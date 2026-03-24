@@ -1,0 +1,53 @@
+[
+  {
+    "id": 680,
+    "author": "model",
+    "payload": {
+      "type": "thinking",
+      "text": "**Defining the Foundation**\n\nI'm focusing on the \"Askless AI\" platform. It's a complex undertaking, so I'm starting by defining core features. The frontend will be built with React 18, TypeScript, Vite, Tailwind CSS, Zustand, React Query, and Recharts. This provides a solid foundation.\n\n\n",
+      "cMarkNode": {}
+    },
+    "createdTimestamp": {
+      "seconds": 1773161770,
+      "nanos": 208847723
+    },
+    "doneTimestamp": {
+      "seconds": 1773161775,
+      "nanos": 119869000
+    },
+    "turnIdentifier": "1773161770-208847723",
+    "appletEventMetadata": [
+      "77137797-3a5e-461f-880a-0b1e9dbba2a8",
+      [
+        "1773161772",
+        863827000
+      ]
+    ],
+    "status": 3,
+    "mergedTurnIdentifiers": {}
+  },
+  {
+    "id": 681,
+    "author": "model",
+    "payload": {
+      "type": "error",
+      "error": "The task was canceled.",
+      "metadata": {
+        "message": "",
+        "isQuotaExceeded": false
+      },
+      "isCancelError": true,
+      "isLoopingError": false
+    },
+    "createdTimestamp": {
+      "seconds": 1773161774,
+      "nanos": 627377000
+    },
+    "doneTimestamp": {
+      "seconds": 1773161774,
+      "nanos": 627377000
+    },
+    "turnIdentifier": "1773161774-627377000",
+    "status": 3
+  }
+]
