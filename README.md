@@ -1,4 +1,4 @@
-# Patterns — Autonomous AI Data Analyst
+# Patterns — Autonomous AI-Native Data Analyst
 
 Patterns is an AI-native data analysis platform that transforms raw datasets into actionable business insights. Instead of providing users with analytics tools and dashboards to operate manually, Patterns acts as an autonomous AI analyst that understands business goals, analyzes data, executes code, generates visualizations, and delivers recommendations automatically.
 
